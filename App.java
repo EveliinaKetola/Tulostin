@@ -26,6 +26,11 @@ public class App {
           System.out.println(luku1 + " - " + luku2 + " = " + erotus);
           System.out.println(luku1 + " / " + luku2 + " = " + jako);
 
+          luku1 = 5;
+          luku2 = 10;
+          System.out.println("Luku1-muuttujan arvo " + luku1);
+          System.out.println("Luku2-muuttujan arvo " + luku2);
+
         //  // omat testit
         //  int number = 120;
         //  if (number > 100) {
